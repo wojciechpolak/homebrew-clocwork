@@ -10,8 +10,8 @@ class Clocwork < Formula
 
   desc "Aggregate cloc line counts across several projects into one report"
   homepage "https://github.com/wojciechpolak/clocwork"
-  url "https://github.com/wojciechpolak/clocwork/releases/download/v1.0.1/clocwork-1.0.1-py3-none-any.whl", using: :nounzip
-  sha256 "c204717d6e69d6b7ab220e63ae6ee3d02f3bea05f25bb0a7dc4bfc0f9e6d031a"
+  url "https://github.com/wojciechpolak/clocwork/releases/download/v1.0.2/clocwork-1.0.2-py3-none-any.whl", using: :nounzip
+  sha256 "dbd9da3debac1c4b13d37aaa1ec90ce1fbf343f15866645294d3ffc5f7160f27"
   license "GPL-3.0-or-later"
 
   depends_on "cloc"
